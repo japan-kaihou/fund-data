@@ -123,6 +123,12 @@
           "side": "売る",
           "amount": 100,
           "all": false
+        },
+        {
+          "date": "2026-11-30",
+          "asset": "S&P500",
+          "side": "買う",
+          "amount": 150
         }
       ]
     }
