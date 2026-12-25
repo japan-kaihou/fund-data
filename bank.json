@@ -161,6 +161,11 @@
           "amount": 150
         }
       ]
+    },
+    "あおい2": {
+      "salt": "00f541315dc6f3f7",
+      "pin_hash": "b03c023a1cb6b6f028a5cc4b3e77bbce3f23566f3ec6be0b71caab5d1c3d5884",
+      "trades": []
     }
   }
 }
