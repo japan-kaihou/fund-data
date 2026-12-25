@@ -183,6 +183,12 @@
           "asset": "TOPIX(1306連動ETF)",
           "side": "買う",
           "amount": 150
+        },
+        {
+          "date": "2026-12-07",
+          "asset": "TOPIX(1306連動ETF)",
+          "side": "買う",
+          "amount": 150
         }
       ]
     }
