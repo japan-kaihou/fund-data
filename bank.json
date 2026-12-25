@@ -195,6 +195,12 @@
           "asset": "TOPIX(1306連動ETF)",
           "side": "買う",
           "amount": 150
+        },
+        {
+          "date": "2026-12-25",
+          "asset": "オルカン(ACWI代用)",
+          "side": "買う",
+          "amount": 150
         }
       ]
     }
